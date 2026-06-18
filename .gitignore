@@ -11,6 +11,9 @@ env/
 # Claude Code local (personal) settings
 .claude/settings.local.json
 
+# Local secrets — WiFi credentials etc. (copy secrets.h.example -> secrets.h)
+secrets.h
+
 # OS / editor cruft
 .DS_Store
 Thumbs.db
