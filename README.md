@@ -8,6 +8,10 @@ and live temperature / pressure — all updating in real time in a browser.
 The backend reuses **your existing** `bmp180_sensor.py`, `bmp280_sensor.py`, and
 `mpu6050_sensor.py` modules unchanged. Drop them next to `app.py`.
 
+> **No Raspberry Pi?** There's a standalone **ESP32 port** in [`esp32/`](esp32/)
+> that reads the same sensors and serves the identical HUD over WiFi — see
+> [esp32/README.md](esp32/README.md).
+
 ```
 sensor-hud/
 ├── app.py                 # reads sensors, fuses data, streams over SSE
